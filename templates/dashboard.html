@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyPokéPack - Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="top">
+      <div>
+        <h1>Dashboard</h1>
+        <div>Connecté en tant que <b>{{.User.Username}}</b> ({{.User.Email}})</div>
+        <div>Total de cartes : <b>{{.TotalCards}}</b></div>
+      </div>
+
+      <form method="post" action="/logout">
+        <button type="submit">Déconnexion</button>
+      </form>
+    </div>
+
+  {{if .Error}}<div class="error">{{.Error}}</div>{{end}}
+
+    <div class="card">
+      <h2>Actions</h2>
+      <div class="actions">
+        <form method="post" action="/open-pack">
+          <button type="submit">Ouvrir un pack (3 cartes)</button>
+        </form>
+
+        <form method="get" action="/pokemon" class="actions">
+          <input class="input-inline" name="id" type="number" min="1" placeholder="ID Pokémon (ex: 25)" />
+          <button type="submit">Découvrir</button>
+        </form>
+      </div>
+    </div>
+
+  <h2>Ma collection</h2>
+
+  {{if not .Cards}}
+    <p>Aucune carte pour l'instant. Clique sur "Ouvrir un pack".</p>
+  {{end}}
+
+    <div class="grid">
+      {{range .Cards}}
+        <div class="poke">
+          <div class="row">
+            <img class="img-pixel poke-img-sm" src="{{.ImageURL}}" alt="{{.Name}}" />
+            <div>
+              <div><b>{{.Name}}</b> (#{{.PokemonID}})</div>
+              <div>Types: {{.Types}}</div>
+            </div>
+          </div>
+        </div>
+      {{end}}
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyPokéPack - Découverte</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container container-narrow">
+    <h1>Découvrir un Pokémon</h1>
+
+  {{if .Error}}<div class="error">{{.Error}}</div>{{end}}
+
+    {{if .Pokemon}}
+      <div class="card">
+        <div class="row row-lg">
+          <img class="img-pixel poke-img-lg" src="{{.Pokemon.ImageURL}}" alt="{{.Pokemon.Name}}" />
+          <div>
+            <div><b>{{.Pokemon.Name}}</b> (#{{.Pokemon.ID}})</div>
+            <div>Types:
+              {{range $i, $t := .Pokemon.Types}}{{if $i}}, {{end}}{{$t}}{{end}}
+            </div>
+            <p class="mt-10">(Cette page n'ajoute pas la carte à ta collection.)</p>
+          </div>
+        </div>
+      </div>
+    {{end}}
+
+    <p class="mt-20"><a href="/dashboard">Retour au dashboard</a></p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyPokéPack - Connexion</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container container-narrow">
+    <h1>MyPokéPack</h1>
+    <div class="card">
+      <h2>Connexion</h2>
+
+    {{if .Error}}<div class="error">{{.Error}}</div>{{end}}
+
+      <form method="post" action="/login">
+        <label>Email ou username</label>
+        <input name="identifier" type="text" />
+
+        <label>Mot de passe</label>
+        <input name="password" type="password" />
+
+        <button class="mt-10" type="submit">Se connecter</button>
+      </form>
+
+      <p>Pas de compte ? <a href="/register">S'inscrire</a></p>
+    </div>
+  </div>
+</body>
+</html>

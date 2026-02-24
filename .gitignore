@@ -1,0 +1,9 @@
+# Binaire Go
+mypokepack
+
+# Base de données SQLite
+mypokepack.db
+
+# Fichiers temporaires
+*.log
+*.tmp

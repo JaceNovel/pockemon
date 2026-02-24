@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyPokéPack - Inscription</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container container-narrow">
+    <h1>MyPokéPack</h1>
+    <div class="card">
+      <h2>Inscription</h2>
+
+    {{if .Error}}<div class="error">{{.Error}}</div>{{end}}
+
+      <form method="post" action="/register">
+        <label>Username</label>
+        <input name="username" type="text" />
+
+        <label>Email</label>
+        <input name="email" type="email" />
+
+        <label>Mot de passe</label>
+        <input name="password" type="password" />
+
+        <button class="mt-10" type="submit">Créer mon compte</button>
+      </form>
+
+      <p>Déjà un compte ? <a href="/login">Se connecter</a></p>
+    </div>
+  </div>
+</body>
+</html>

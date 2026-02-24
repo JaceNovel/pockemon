@@ -1,0 +1,119 @@
+body {
+  font-family: sans-serif;
+  color: #111;
+  background: #fff;
+  margin: 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.container-narrow {
+  max-width: 900px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.error {
+  background: #ffecec;
+  border: 1px solid #ffb3b3;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 10px 14px;
+}
+
+a {
+  color: #0b5;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.poke {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.row-lg {
+  gap: 16px;
+}
+
+.mt-10 {
+  margin-top: 10px;
+}
+
+.mt-20 {
+  margin-top: 20px;
+}
+
+.img-pixel {
+  image-rendering: pixelated;
+}
+
+.poke-img-sm {
+  width: 96px;
+  height: 96px;
+}
+
+.poke-img-md {
+  width: 120px;
+  height: 120px;
+}
+
+.poke-img-lg {
+  width: 160px;
+  height: 160px;
+}
+
+.input-inline {
+  width: 220px;
+  margin-top: 0;
+}
