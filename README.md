@@ -107,4 +107,4 @@ Le schéma est créé automatiquement au démarrage (voir [db.go](db.go)).
 - [pokeapi.go](pokeapi.go) : appel à l’API externe
 - [handlers.go](handlers.go) : logique des pages (register/login/dashboard/open-pack)
 - [templates/](templates/) : pages HTML
-- [static/style.css](static/style.css) : CSS (séparé du HTML)
+- [static/style.css](static/style.css) : CSS
